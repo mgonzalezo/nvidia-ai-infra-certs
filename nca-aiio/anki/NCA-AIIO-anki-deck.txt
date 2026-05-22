@@ -1,0 +1,61 @@
+What distinguishes AI, Machine Learning, and Deep Learning?;<b>AI</b> is the comprehensive field; <b>Machine Learning</b> is a subset using data-driven models; <b>Deep Learning</b> is a subset of ML utilizing neural networks. 
+Which software element is required for InfiniBand fabric operation?;<b>OpenSM</b> (Open Subnet Manager).<br><br><i>Context:</i> Manages topology, switch configuration, and routing.
+What is the primary advantage of InfiniBand compared to Ethernet?;<b>Reduced latency.</b><br><br><i>Context:</i> Microsecond-scale latency is critical for AI clusters.
+Which phase of the Deep Learning workflow benefits most from multi-node architecture?;<b>Training.</b><br><br><i>Context:</i> Distributing massive computation/memory requirements across nodes reduces time.
+Which architectural concept is the foundation for Large Language Models (LLMs)?;<b>Transformer model.</b><br><br><i>Context:</i> Uses self-attention mechanisms (e.g., BERT, GPT).
+What is the primary advantage of NVIDIA NIMs?;<b>Fast and simple deployment.</b><br><br><i>Context:</i> Packages models with dependencies and optimized runtimes for production.
+For what workload is NVIDIA Merlin primarily designed?;<b>Recommender Systems.</b>
+What is the maximum number of MIG instances supported by an H100 GPU?;<b>7</b>.
+How many 1 Gb Ethernet <i>in-band</i> network connections does a DGX H100 have?;<b>0</b>.<br><br><i>Context:</i> It uses high-speed ConnectX-7 for in-band. The 1Gb port is for Out-of-Band (BMC).
+What command checks GPU utilization on a DGX system?;<b>nvidia-smi</b>.
+What is the significance of Slurm in an AI cluster?;<b>Assists with job scheduling and resource allocation.</b>
+What is the primary benefit of NVIDIA GPUDirect RDMA?;<b>Enables direct data transfers between GPU and Network (bypassing CPU/OS).</b> 
+Which two aspects of Kubernetes orchestration are accurate?;1. <b>Advanced scheduling capabilities.</b><br>2. <b>Load balancing.</b>
+Which tool should a data center admin use for enterprise-scale GPU monitoring?;<b>NVIDIA DCGM</b> (Data Center GPU Manager).
+What is the primary function of DCGM?;<b>Monitor GPU health, performance, and power.</b>
+Which networking feature is most critical for large-scale Deep Learning training?;<b>High throughput and low latency.</b>
+How do you balance workloads in a cluster with uneven utilization?;<b>Use GPU Operator with Kubernetes for dynamic scheduling.</b>
+Why is a job scheduler important in resource-constrained clusters?;<b>It efficiently allocates resources and optimizes execution.</b>
+What is the standard container orchestration tool for AI clusters?;<b>Kubernetes.</b>
+What is the main advantage of using Containers in AI?;<b>Ensures consistent application execution environments.</b>
+How many Mellanox ConnectX-6 VPI cards are in a DGX A100?;<b>8</b>.
+How many distinct network fabrics are typically in an AI cluster?;<b>4</b>.<br><br><i>Context:</i> Compute, Storage, In-band Management, Out-of-Band Management.
+Which platform enables parallel programming in C++/Python with extensions?;<b>CUDA.</b>
+Which software component enables multi-GPU training distribution?;<b>CUDA</b> (supported by NCCL for communication).
+Why might performance vary across Cloud Providers with identical instances?;<b>Variations in provider-specific optimizations and software stack.</b>
+Which tool identifies GPU utilization imbalances across a cluster?;<b>NVIDIA DCGM.</b>
+How do you proactively detect GPU health issues?;<b>Set up NVIDIA DCGM health checks and alerts.</b>
+How do you fix latency spikes in Fraud Detection under heavy load?;<b>Implement Model Parallelism.</b><br><br><i>Context:</i> Splits the model across GPUs to increase throughput.
+How do you identify the source of inference performance degradation?;<b>Analyze GPU memory usage using nvidia-smi.</b>
+Which industry has AI improved via Predictive Maintenance?;<b>Manufacturing.</b>
+How do you optimize GPU utilization in a training cluster?;<b>Use NVIDIA MIG to partition GPUs.</b>
+Which technology is best for multi-tenant GPU virtualization?;<b>NVIDIA vGPU Technology.</b>
+Which metric best identifies underutilized GPUs?;<b>GPU Core Utilization.</b><br><br><i>Context:</i> Measures active processing time vs idle time.
+How do you handle unpredictable demand spikes efficiently?;<b>Use a Hybrid Cloud model.</b><br><br><i>Context:</i> On-prem for steady load, Cloud for spikes.
+What is the most efficient approach to cluster orchestration?;<b>Kubernetes-based dynamic allocation.</b>
+Which network feature reduces inter-node training latency?;<b>InfiniBand with RDMA.</b>
+Which log file diagnoses GPU performance issues on DGX?;<b>NVIDIA GPU utilization logs (nvidia-smi).</b>
+What is the critical network factor for distributed training?;<b>Implementing InfiniBand with RDMA support.</b>
+Which metric identifies resource contention in multi-tenant clusters?;<b>GPU Utilization Across Jobs.</b>
+Difference between Training and Inference Architecture?;<b>Training</b> = Performance/Throughput.<br><b>Inference</b> = Low Latency.
+Which two factors primarily drove AI adoption?;1. <b>High-Powered GPUs.</b><br>2. <b>Large amounts of data.</b>
+What is the accurate description of GPU vs CPU?;<b>GPUs</b> = Parallel tasks (many cores).<br><b>CPUs</b> = Serial tasks (complex cores).
+Which two components are included in the NVIDIA GPU Operator?;1. <b>GPU Drivers.</b><br>2. <b>DCGM.</b>
+How does Network Architecture differ for Training vs Inference?;<b>Training</b> needs High Bandwidth.<br><b>Inference</b> needs Low Latency.
+What does "GPU Utilization" actually measure?;<b>Percentage of time the GPU is actively processing data.</b>
+What technology allows GPU access to storage without the CPU?;<b>GPUDirect Storage.</b>
+Which software enables GPU Virtualization?;<b>NVIDIA vGPU.</b>
+Why use multi-node training?;<b>The model is too large to fit in a single GPU's memory.</b>
+Which RDMA feature reduces CPU utilization?;<b>Hardware offloading on network adapters.</b>
+Which tool is for Enterprise-scale AI infrastructure management?;<b>NVIDIA Base Command Manager.</b>
+What is a key advantage of On-Prem infrastructure?;<b>Data security and sovereignty.</b>
+What is Out-of-Band Management used for?;<b>Managing devices independently of the production network.</b>
+What are the three main constraints in high-density data centers?;<b>Power, Cooling, and Physical Space.</b>
+Key advantage of Cloud vs On-Prem GPU infrastructure?;<b>Lower cost barrier to entry (OpEx vs CapEx).</b>
+Which GPU core simulates realistic lighting?;<b>Ray Tracing Cores.</b>
+What is the purpose of a DPU?;<b>Offload, accelerate, and isolate infrastructure workloads (Network/Security/Storage).</b>
+Which solution is best for real-time collaboration/rendering?;<b>NVIDIA Certified Server with RTX GPUs.</b>
+What Linux distro is DGX OS built on?;<b>Ubuntu (LTS).</b>
+Which GPU is best for training Self-Driving Car networks?;<b>NVIDIA H100.</b>
+What is an ideal PUE (Power Usage Effectiveness) value?;<b>1.2</b> (Indicates high efficiency).
+What are three key features of InfiniBand?;1. <b>Low Latency.</b><br>2. <b>High Bandwidth.</b><br>3. <b>CPU Offloads.</b>
